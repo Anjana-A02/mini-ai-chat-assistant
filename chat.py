@@ -10,12 +10,12 @@ client = OpenAI(
 )
 
 user_prompt = input("Prompt: ")
-system_prompt= "Limit your answer to one sentence."
+system_prompt = "Limit your answer to one sentence."
 response = client.chat.completions.create(
     model="openrouter/free",
     messages=[
         {"role": "system", "content": system_prompt},
-        {"role":"user","content":user_prompt}
+        {"role": "user","content":user_prompt}
     ]
 )
 
